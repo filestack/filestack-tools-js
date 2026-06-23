@@ -61,7 +61,7 @@
     "prettier-stylelint": "^0.4.2",
     "prettier-tslint": "^0.4.2",
     "standard-version": "^9.0.0",
-    "terser-webpack-plugin": "^4.2.3",
+    "terser-webpack-plugin": "^5.6.1",
     "ts-jest": "^24.3.0",
     "ts-lint": "^4.5.1",
     "ts-loader": "^8.0.12",
